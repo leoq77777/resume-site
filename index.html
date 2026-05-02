@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>覃禹童 · 计算机科学硕士</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Prata&family=Inter:wght@350;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ── reset & base ── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Inter', -apple-system, sans-serif;
+  font-weight: 400;
+  background: #faf8f5;
+  color: #1a1a1a;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── grid ── */
+.page { max-width: 1040px; margin: 0 auto; padding: 80px 40px 120px; }
+
+/* ── header ── */
+header {
+  margin-bottom: 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.name-block h1 {
+  font-family: 'Prata', serif;
+  font-weight: 400;
+  font-size: clamp(2.8rem, 6vw, 4.2rem);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: #1a1a1a;
+  margin-bottom: 6px;
+}
+.name-block .sub {
+  font-size: 0.95rem;
+  color: #888;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.contact {
+  text-align: right;
+  font-size: 0.85rem;
+  line-height: 1.8;
+  color: #555;
+}
+.contact a {
+  color: #1a1a1a;
+  text-decoration: none;
+  border-bottom: 1px solid #ddd;
+  transition: border-color .2s;
+}
+.contact a:hover { border-color: #1a1a1a; }
+
+/* ── section ── */
+section { margin-bottom: 70px; }
+.section-label {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #bbb;
+  margin-bottom: 20px;
+}
+
+/* ── about ── */
+.about-text {
+  font-size: 1.05rem;
+  max-width: 680px;
+  color: #444;
+}
+.about-text strong { color: #1a1a1a; font-weight: 500; }
+
+/* ── grid cards ── */
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+@media (max-width: 700px) { .grid-2 { grid-template-columns: 1fr; } }
+
+.card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 28px 30px;
+  border: 1px solid #eee;
+  transition: box-shadow .25s, border-color .25s;
+}
+.card:hover { box-shadow: 0 4px 24px rgba(0,0,0,.04); border-color: #ddd; }
+.card h3 {
+  font-family: 'Prata', serif;
+  font-weight: 400;
+  font-size: 1rem;
+  margin-bottom: 4px;
+  color: #1a1a1a;
+}
+.card .meta {
+  font-size: 0.75rem;
+  color: #999;
+  margin-bottom: 12px;
+}
+.card p {
+  font-size: 0.85rem;
+  color: #555;
+  line-height: 1.65;
+}
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 12px;
+}
+.tag {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.65rem;
+  padding: 3px 10px;
+  border-radius: 20px;
+  background: #f3f1ee;
+  color: #666;
+}
+
+/* ── project cards ── */
+.project-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 32px 30px;
+  border: 1px solid #eee;
+  margin-bottom: 16px;
+  transition: box-shadow .25s, border-color .25s;
+}
+.project-card:hover { box-shadow: 0 4px 24px rgba(0,0,0,.04); border-color: #ddd; }
+.project-card h3 {
+  font-family: 'Prata', serif;
+  font-weight: 400;
+  font-size: 1.05rem;
+  margin-bottom: 2px;
+}
+.project-card .subhead {
+  font-size: 0.8rem;
+  color: #999;
+  margin-bottom: 12px;
+}
+.project-card ul {
+  list-style: none;
+  font-size: 0.85rem;
+  color: #555;
+  line-height: 1.7;
+}
+.project-card ul li::before {
+  content: "→ ";
+  color: #ccc;
+}
+
+/* ── footer ── */
+footer {
+  margin-top: 80px;
+  padding-top: 30px;
+  border-top: 1px solid #eee;
+  font-size: 0.75rem;
+  color: #bbb;
+  display: flex;
+  justify-content: space-between;
+}
+</style>
+</head>
+<body>
+
+<div class="page">
+
+<!-- header -->
+<header>
+  <div class="name-block">
+    <h1>覃禹童</h1>
+    <div class="sub">Qin Yutong</div>
+  </div>
+  <div class="contact">
+    +86 150 7107 1033<br>
+    <a href="mailto:leoq728@163.com">leoq728@163.com</a>
+  </div>
+</header>
+
+<!-- about -->
+<section>
+  <div class="section-label">About</div>
+  <div class="about-text">
+    计算机科学硕士在读，先后就读于 <strong>南京大学</strong>（经济学学士）和 <strong>哥伦比亚大学</strong>（CS硕士）。
+    对系统底层与 AI 工程化有持续的兴趣——写过 C++ 服务端、搞过推荐系统、做过 LLM 推理后端，
+    也独立开发过全栈 AI Agent。相信好的工程师既要懂硬件边界，也要会搭上层应用。
+  </div>
+</section>
+
+<!-- education + skills -->
+<section>
+  <div class="section-label">Education · Skills</div>
+  <div class="grid-2">
+    <div class="card">
+      <h3>Columbia University</h3>
+      <div class="meta">M.S. Computer Science · 2026 – 2027</div>
+      <h3 style="margin-top:16px;">Nanjing University</h3>
+      <div class="meta">B.S. Economics · 2021 – 2025</div>
+      <p>核心课程：高级程序设计、数据结构、计算机网络、操作系统、算法设计</p>
+    </div>
+    <div class="card">
+      <h3>Skills</h3>
+      <div class="meta">语言 & 工具</div>
+      <div class="tag-list">
+        <span class="tag">C/C++</span>
+        <span class="tag">Python</span>
+        <span class="tag">SQL</span>
+        <span class="tag">Lua</span>
+        <span class="tag">Git</span>
+        <span class="tag">Linux</span>
+        <span class="tag">Docker</span>
+        <span class="tag">Kafka</span>
+        <span class="tag">MySQL</span>
+        <span class="tag">Redis</span>
+        <span class="tag">LangChain</span>
+        <span class="tag">LangGraph</span>
+        <span class="tag">Make/CMake</span>
+      </div>
+      <div class="meta" style="margin-top:16px;">语言</div>
+      <p>CET-4 630 · CET-6 608 · IELTS 7.5</p>
+    </div>
+  </div>
+</section>
+
+<!-- experience -->
+<section>
+  <div class="section-label">Experience</div>
+  <div class="card" style="background:#fff;">
+    <h3>快手科技 · 推荐系统实习生</h3>
+    <div class="meta">算法引擎部 · 北京 · 2025.7 – 2026.2</div>
+    <ul style="list-style:none;font-size:0.85rem;color:#555;line-height:1.7;">
+      <li>→ 主导海外推荐引擎冷启动与社交模块重构，35k+ QPS 下节省约 12% CPU</li>
+      <li>→ 重构冷启动离线样本流，链路处理耗时降低约 8%</li>
+      <li>→ 设计共享上下文特征存储方案，高峰期请求平均耗时降低 80ms，节省约 7% CPU</li>
+      <li>→ 参与端到端生成式推荐模型（OneRec）部署至海外推荐降级链路，App 用户时长 +0.9%，CPU 算力 -6.2%</li>
+    </ul>
+  </div>
+</section>
+
+<!-- projects -->
+<section>
+  <div class="section-label">Projects</div>
+
+  <div class="project-card">
+    <h3>nano-vLLM-MLX</h3>
+    <div class="subhead">Apple Silicon MLX 推理后端 · 2026.04</div>
+    <ul>
+      <li>为 nano-vLLM 实现 Apple Silicon MLX 推理后端，打通模型转换→推理→验证→基准全流程</li>
+      <li>设计 MLXLLM / MLXEngine / MLXModelLoader 独立模块，在保留 CUDA 路径前提下扩展 macOS 推理</li>
+      <li>开发 HF→MLX 自动转换与基准工具，支持 4-bit / NVFP4 量化，在 Qwen3-0.6B 上完成端到端验证</li>
+      <li>P50 latency ≈ 338–1488ms，峰值 ~385 chars/s</li>
+    </ul>
+    <div class="tag-list">
+      <span class="tag">Python</span>
+      <span class="tag">MLX</span>
+      <span class="tag">Quantization</span>
+      <span class="tag">LLM</span>
+    </div>
+  </div>
+
+  <div class="project-card">
+    <h3>EZInvest · 轻量投资 Agent</h3>
+    <div class="subhead">全栈 AI Agent · 2026.03</div>
+    <ul>
+      <li>基于 FastAPI + LangGraph + Next.js + Ollama 构建可离线运行的金融投研 Agent</li>
+      <li>实现 Plan-Execute-Summarize 多阶段推理架构 + Reasoner / Tool Harness / Observation Pool</li>
+      <li>集成 yfinance、混合 RAG（FAISS + BM25 + pgvector + RRF + BGE-Reranker）、FinBERT 情感分析</li>
+      <li>多层 Prompt 体系处理时间上下文与实体消歧，SSE 实时展示推理流程</li>
+    </ul>
+    <div class="tag-list">
+      <span class="tag">LangGraph</span>
+      <span class="tag">FastAPI</span>
+      <span class="tag">Next.js</span>
+      <span class="tag">RAG</span>
+      <span class="tag">Docker</span>
+    </div>
+  </div>
+
+  <div class="project-card">
+    <h3>高性能 Web Server</h3>
+    <div class="subhead">C++ · Reactor · Epoll · 2025.06</div>
+    <ul>
+      <li>基于 Reactor 模式、非阻塞 I/O、线程池与 Epoll 实现 C++ HTTP Server</li>
+      <li>有限状态机解析 HTTP/1.1，支持静态文件服务与 CGI 动态内容</li>
+      <li>RAII 管理 MySQL 连接池 + 异步日志系统，压测稳定支撑 10,000+ QPS</li>
+    </ul>
+    <div class="tag-list">
+      <span class="tag">C++</span>
+      <span class="tag">Epoll</span>
+      <span class="tag">Thread Pool</span>
+      <span class="tag">MySQL</span>
+    </div>
+  </div>
+</section>
+
+<!-- footer -->
+<footer>
+  <span>覃禹童 · Qin Yutong</span>
+  <span>Built with care</span>
+</footer>
+
+</div>
+
+</body>
+</html>
